@@ -1,79 +1,59 @@
-Cybersecurity Portfolio
+# Adel Mahdi | Cybersecurity Portfolio
 
-About Me
+**Cybersecurity learner · Security operations · Risk and compliance**
 
-Adel Mahdi
-Cybersecurity Enthusiast | Security Auditor | Compliance Specialist
-📧 yahara97.am@gmail.com | 🔗 [LinkedIn/GitHub Portfolio Link]
+Welcome to my portfolio. This repository documents cybersecurity exercises, case studies, and practical projects completed during my learning journey.
 
+> **Current learning:** Google Cybersecurity Professional Certificate — Course 4 (Linux and SQL), in progress.
 
----
+## About me
 
-📜 Professional Summary
+I am developing practical cybersecurity skills, with interests in security operations, security auditing, and governance, risk, and compliance (GRC).
 
-Passionate cybersecurity professional with experience in risk assessments, security audits, and compliance analysis. Skilled in implementing the NIST Cybersecurity Framework (NIST CSF), performing vulnerability assessments, and ensuring PCI DSS, GDPR, and other regulatory compliance.
+- **Email:** [yahara97.am@gmail.com](mailto:yahara97.am)
+- **GitHub:** [adehassan97](https://github.com/adehassan97)
+- **Career interests:** Junior SOC Analyst · Cybersecurity Analyst · GRC Analyst
 
+## Portfolio projects
 
----
+| Project | Focus | Status |
+|---|---|---|
+| [Botium Toys internal audit](projects/botium-toys-audit/README.md) | Training case study: audit scope, risk review, control assessment, and recommendations | Documentation in progress |
+| [SQL query filtering](projects/sql-query-filtering/README.md) | Filtering security log and employee data using SQL conditions | Coursera activity in progress |
 
-🔍 Security Audit: Botium Toys Internal Audit
+### Future project areas
 
-Project: Internal Security Audit for Botium Toys
-Objective: Assess IT security posture, identify risks, and ensure compliance with industry standards.
-Framework Used: NIST Cybersecurity Framework (NIST CSF)
+These are planned learning goals, not claims of completed work. Reports and evidence will be added before any project is marked complete.
 
-📌 Audit Scope & Goals
+- Network traffic analysis with Wireshark and Nmap
+- Linux permissions and system hardening
+- Incident response documentation
+- Secure database queries and SQL injection concepts
+- Security automation with Python
 
-Evaluate security measures for Botium Toys' growing online presence.
+## Skills in development
 
-Ensure compliance with PCI DSS (Payment Card Industry Data Security Standard) and GDPR (General Data Protection Regulation).
+- Security principles, risk, controls, and threat awareness
+- NIST Cybersecurity Framework (NIST CSF), PCI DSS, and GDPR concepts
+- Linux command line and SQL
+- Wireshark, Nmap, and Python (learning and practice)
 
-Identify potential security risks and recommend mitigations.
+Specific hands-on experience will be described in the relevant project reports.
 
+## Certifications and learning
 
-🛠 Key Findings & Risks
+- **Google Cybersecurity Professional Certificate** — in progress; currently studying Course 4.
+- Other certifications will be listed when their status is confirmed.
 
-✅ Compliance Assessment
+## Project documentation standards
 
-📢 Recommendations
+Each project should explain its scenario, objective, scope, tools, steps, evidence-based findings, recommendations, limitations, and lessons learned.
 
-Implement role-based access control (RBAC) to restrict employee access.
+I do not publish confidential information, credentials, or sensitive organizational data. Training scenarios are identified as simulations or case studies.
 
-Encrypt all customer and payment data per PCI DSS requirements.
+## Contact
 
-Deploy an Intrusion Detection System (IDS) for real-time monitoring.
+- **Email:** [yahara97.am@gmail.com](mailto:yahara97.am)
+- **GitHub:** [github.com/adehassan97](https://github.com/adehassan97)
 
-Develop a Disaster Recovery Plan (DRP) and test it regularly.
-
-
-
----
-
-📂 Other Cybersecurity Projects
-
-Network Security Analysis – Used Wireshark & Nmap to analyze traffic and detect vulnerabilities.
-
-Incident Handling Report – Simulated cyber attack and documented the response process.
-
-Linux Security & Hardening – Implemented user permissions and firewall configurations.
-
-SQL Injection Testing – Performed SQL injection tests and secured database queries.
-
-
-
----
-
-📜 Certifications & Skills
-
-✔️ CompTIA Security+ (In Progress)
-✔️ CEH - Certified Ethical Hacker (Planned)
-✔️ Python for Security Automation
-✔️ Network & Web Application Security
-
-
----
-
-🔗 Connect with Me
-
-📧 yahara97.am@gmail.com | 🔗 [GitHub Portfolio Link] | 🌐 [LinkedIn Profile]
-
+*This portfolio is a living record of my cybersecurity learning and practical development.*
